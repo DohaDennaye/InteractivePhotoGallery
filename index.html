@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Photo Gallery</title>
+
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+
+<body onload="addTabFocus()">
+
+    <header>
+        <h1>My Interactive Photo Gallery</h1>
+        <p>Explore the gallery using your mouse or keyboard.</p>
+    </header>
+
+    <main>
+
+        <div id="image">
+            Hover over or focus on an image below to display it here.
+        </div>
+
+        <h2>Photo Collection</h2>
+
+        <div class="gallery">
+
+            <img class="preview"
+                 alt="Styling with a Bandana"
+                 src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon.jpg"
+                 onmouseover="upDate(this)"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+            <img class="preview"
+                 alt="A Boy Spending Time with His Dog"
+                 src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon2.JPG"
+                 onmouseover="upDate(this)"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+            <img class="preview"
+                 alt="A Young Puppy"
+                 src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon3.jpg"
+                 onmouseover="upDate(this)"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+            <img class="preview"
+                 alt="A Golden Retriever in a Green Field"
+                 src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600"
+                 onmouseover="upDate(this)"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+            <img class="preview"
+                 alt="A Cute Brown Puppy"
+                 src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600"
+                 onmouseover="upDate(this)"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+            <img class="preview"
+                 alt="A Dog Enjoying a Walk Outdoors"
+                 src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=600"
+                 onmouseover="upDate(this)"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+        </div>
+
+    </main>
+
+</body>
+</html>
